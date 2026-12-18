@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+.idea/
+*.iml
+local.properties
+keystore.properties
+*.jks
+*.keystore
+build/
+app/build/
+captures/
+.kotlin/
+
+# Local build toolchain and generated artifacts
+.tools/
+local-tmp/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
